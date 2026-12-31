@@ -1,0 +1,76 @@
+# AGENTS.md — <PROJECT NAME>
+
+<Two to four sentences: what this project is, what stack it uses, what it produces.>
+
+Context for opencode sessions in this repo. Read this first; defer details to `README.md` and
+`docs/` (loaded on demand via the `docs` reference).
+
+## Commands
+
+Run from the repo root.
+
+- Build:
+  ```bash
+  <build command>
+  ```
+- Test (note whether tests run as part of the build):
+  ```bash
+  <test command>
+  ```
+- Lint / typecheck:
+  ```bash
+  <lint command>
+  ```
+- Focused/dev loop (hot reload, watch mode, or partial rebuild):
+  ```bash
+  <dev command>
+  ```
+
+<Toolchain notes: language/runtime versions, package managers, anything pinned.>
+
+## Architecture map
+
+| Concern | Location |
+|---|---|
+| Entry point / app bootstrap | `<path>` |
+| <Module or layer A> | `<path>` |
+| <Module or layer B> | `<path>` |
+| Config / schemas | `<path>` |
+| API surface / routes | `<path>` |
+| Tests | `<path>` |
+
+<One or two sentences on how the modules compile, bundle, or deploy, and in what order.>
+
+## Extension contracts
+
+<The "must match" rules that fail silently when violated.>
+
+To add a new <unit of work>:
+
+1. <step — file>
+2. <step — file>
+3. <step — registration point, if any>
+4. <step — tests>
+
+**Must match:** <identifiers/names/schemas that have to agree across files>.
+
+## Gotchas
+
+- <Global state / CSS / shared namespace pitfalls.>
+- <Generated or bundled files that must not be hand-edited.>
+- <Rebuild matrix: what needs a full rebuild vs a hot reload.>
+- <Stale comments or misleading docs; where to trust instead.>
+
+## Verification expectations
+
+- <What must pass before work is considered done.>
+- <Which tests are fast/local vs require special infrastructure.>
+
+## Pointers
+
+- `README.md` — <what it covers>.
+- `docs/ONBOARDING.md` — <what it covers>.
+- `docs/PRIMER.md` — <what it covers>.
+
+<If personal: Do not commit AGENTS.md, opencode.json, or the docs/ onboarding files; they are
+listed in .gitignore.>

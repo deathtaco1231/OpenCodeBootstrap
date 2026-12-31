@@ -1,0 +1,110 @@
+# <PROJECT NAME> — Onboarding Guide
+
+This guide explains **how the codebase is organized** and **how one <unit> is wired together end
+to end**. It complements the project's `README.md`, which covers user-facing behaviour.
+
+> All paths are relative to the repository root.
+
+## Table of contents
+
+1. Start here — reading order
+2. The repo map
+3. The <N>-language / <N>-module model
+4. The build pipeline
+5. The wiring contract for a <unit>
+6. Annotated walkthrough — <REFERENCE UNIT>
+7. Data-flow trace — <FEATURE>
+8. Extension trace — adding a new <unit>
+9. Where do I change X?
+10. Gotchas
+
+---
+
+## 1. Start here — reading order
+
+1. `README.md` — <role>.
+2. `<path>` — <role>.
+3. `<path>` — <role>.
+4. `<path>` — the smallest complete reference unit.
+5. `<path>` — the build entry point.
+
+## 2. The repo map
+
+```
+<annotated directory tree — one comment per important folder/file>
+```
+
+## 3. The model
+
+<Explain each language/module and what it owns. State where the layers meet (HTTP/RPC/events).>
+
+| Layer | Location | Purpose |
+|---|---|---|
+| <layer> | `<path>` | <purpose> |
+
+## 4. The build pipeline
+
+<Diagram the build as text: which step runs first, what it emits, where output goes, what the
+final artifact is. Note anything generated.>
+
+```
+<step>  ->  <output>  ->  <next step>  ->  <artifact>
+```
+
+## 5. The wiring contract for a <unit>
+
+```
+(1) <declaration file>      -> defines identity
+(2) <schema/config file>    -> defines data shape / defaults
+(3) <registration point>    -> makes it known
+(4) <implementation file>   -> the actual logic
+(5) <meta/binding class>    -> bridges config to implementation
+(6) <registry list>         -> registers the instance
+```
+
+**The "must match" rule:** <list identifiers/names that must agree and where each lives>.
+
+## 6. Annotated walkthrough — <REFERENCE UNIT>
+
+Read in this order: <schema>, <declaration>, <implementation>.
+
+### 6a. `<schema/config file>`
+<Line-by-line or section-by-section explanation.>
+
+### 6b. `<declaration file>`
+<...>
+
+### 6c. `<implementation file>`
+<...>
+
+### The full loop
+<Numbered list: from user action, through the layers, back to a visible result.>
+
+## 7. Data-flow trace — <FEATURE>
+
+<Numbered end-to-end trace with exact file:line at every hop.>
+
+The takeaway: <the core pattern in one sentence.>
+
+## 8. Extension trace — adding a new <unit>
+
+<The same six layers as section 5, but as a concrete recipe with file paths.>
+
+## 9. Where do I change X?
+
+| I want to… | Edit these files | Rebuild needed? |
+|---|---|---|
+| <task> | `<path>` | <yes/no + scope> |
+
+## 10. Gotchas
+
+1. <global state / namespace collisions>
+2. <generated files that must not be edited>
+3. <must-match contracts that fail silently>
+4. <rebuild vs hot-reload>
+5. <stale comments / misleading docs>
+
+---
+
+Next: [`PRIMER.md`](./PRIMER.md) teaches the <stack> concepts referenced here, using this repo
+as the example.

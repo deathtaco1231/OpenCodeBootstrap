@@ -1,0 +1,29 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "references": {
+    "docs": {
+      "path": "docs",
+      "description": "Onboarding docs for this repo. Read ONBOARDING.md for architecture and the reference-unit walkthrough; read PRIMER.md for a stack primer using this repo's examples."
+    },
+    "upstream": {
+      "repository": "OWNER/UPSTREAM-EXAMPLES-REPO",
+      "description": "Authoritative upstream examples/spec for the primary framework. Use when this repo's usage is unclear."
+    }
+  },
+  "permission": {
+    "bash": {
+      "git push *": "deny",
+      "git clean *": "deny",
+      "git commit *": "ask",
+      "git reset *": "ask",
+      "git checkout *": "ask",
+      "git merge *": "ask",
+      "git rebase *": "ask",
+      "<build command pattern>": "allow",
+      "<test command pattern>": "allow",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "git log*": "allow"
+    }
+  }
+}

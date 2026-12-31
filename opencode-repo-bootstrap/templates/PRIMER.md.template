@@ -1,0 +1,110 @@
+# <STACK> Primer for <PROJECT>
+
+You are new to <stack> and have inherited a <stack> codebase. This primer teaches the concepts
+you need, using **only examples from this repository**.
+
+- Companion document: [`ONBOARDING.md`](./ONBOARDING.md)
+- Repository root: `<path>`
+
+**Choose a heading list.** If `<stack>` renders a user interface, use the UI/framework headings.
+If it is a library, CLI, service, or backend component (no UI), replace sections 3-8 with the
+non-UI headings below. Delete whichever list you do not use; the section bodies are written to
+cover both.
+
+## Table of contents — UI / framework
+
+1. What `<stack>` is (and is not)
+2. Syntax / idioms you will see
+3. The mental model and lifecycle
+4. Core building blocks (components / units / modules)
+5. Inputs vs internal state
+6. Effects, async, and lifecycle
+7. References, handles, and performance escape hatches
+8. Collections and conditional output
+9. The `<stack>`-specific glue this repo relies on
+10. Concept → file cross-reference
+11. Exercises
+12. Further reading
+
+## Alternate headings — non-UI (library / CLI / service / backend)
+
+1. What `<stack>` is (and is not)
+2. Syntax / idioms you will see
+3. The type and error model
+4. Project and module layout
+5. Entry points and public API
+6. Configuration, dependencies, and injection
+7. Async, concurrency, and I/O
+8. Testing patterns
+9. The `<stack>`-specific glue this repo relies on
+10. Concept → file cross-reference
+11. Exercises
+12. Further reading
+
+---
+
+## 1. What `<stack>` is
+
+<One or two paragraphs of intuition, contrasted with the "manual" approach it replaces. State
+explicitly what it does NOT do and which library/tool the repo uses for those concerns.>
+
+## 2. Syntax / idioms
+
+<The syntax newcomers get wrong. Use a real snippet from the repo with a file:line.>
+
+## 3. The mental model and lifecycle
+
+<UI: how it decides to update (inputs -> output -> diff/apply); when it re-runs and what does
+NOT cause a re-run. Non-UI: how control flows from the entry point through the system, and the
+lifecycle of the main objects/resources. Reference a real example.>
+
+## 4. Core building blocks
+
+<UI: the two or more ways components/units are written in this repo; show the smallest example
+of each and say which is preferred for new work. Non-UI: the primary modules, types, or
+abstractions and how they compose.>
+
+## 5. Inputs vs internal state
+
+- **Inputs / external configuration** = <how data is passed in; where it comes from in this repo>.
+- **Internal state** = <how it is declared and changed>.
+- **The rule**: <what must not be mutated, and why>.
+
+## 6. Effects, async, and lifecycle
+
+<UI: the repo's idiomatic side-effect pattern, including cleanup/teardown, and its trigger
+semantics. Non-UI: how I/O, background work, and startup/shutdown are handled.>
+
+## 7. References, handles, and performance
+
+<UI: when to use refs/handles to avoid re-renders; the repo's example. Non-UI: caching, resource
+pools, streaming, or other performance escape hatches the repo uses.>
+
+## 8. Collections and conditional output
+
+<UI: repo examples of conditional output and mapped lists; why keys must be stable. Non-UI: the
+core data structures and control-flow idioms, and any iteration/streaming patterns.>
+
+## 9. `<stack>`-specific glue
+
+<The annotations, macro, template, registration classes, or config the repo uses to bridge
+`<stack>` to the surrounding platform. Explain each with a file:line.>
+
+## 10. Concept → file cross-reference
+
+| Concept | Read this file | Specific spot |
+|---|---|---|
+| <concept> | `<path>` | `:line` |
+
+## 11. Exercises
+
+Small, safe exercises (prefer ones that do not require a full rebuild). For each: the change, the
+expected observable result, and the concept it teaches.
+
+1. <exercise>
+2. <exercise>
+
+## 12. Further reading
+
+- Official docs: <url>
+- Within the repo: re-read `<reference file>` now that the constructs are explained above.

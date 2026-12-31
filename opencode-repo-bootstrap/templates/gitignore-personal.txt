@@ -1,0 +1,6 @@
+### opencode (personal; not for the shared repo)
+AGENTS.md
+opencode.json
+.opencode/
+docs/ONBOARDING.md
+docs/PRIMER.md
