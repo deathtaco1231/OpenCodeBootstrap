@@ -52,6 +52,12 @@ cp bootstrap.command.md ~/.config/opencode/commands/bootstrap.md
 Then **restart opencode** (config is loaded at startup and is not hot-reloaded). In any repo,
 type `/bootstrap`.
 
+> **Keep the `opencode-repo-bootstrap` folder on disk.** Installing the command copies only
+> `bootstrap.command.md`; `/bootstrap` locates the playbook folder by name at runtime and reads
+> `BOOTSTRAP.md` and `templates/` from it. You can move the folder (e.g. to `~/repos` or
+> `~/Downloads`), but if you delete it the command falls back to its condensed built-in procedure
+> without the template files and won't work as designed.
+
 ---
 
 ## Option C — Install as a global skill (optional)

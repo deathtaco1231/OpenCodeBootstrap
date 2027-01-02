@@ -23,6 +23,12 @@ new machine.**
 | No | Existing codebase | Install it once (`INSTALL.md`) **or** use the fallback, then as above. |
 | No | Brand-new project | Install it once (`INSTALL.md`) **or** use the fallback, then as above. |
 
+> **Keep the downloaded `opencode-repo-bootstrap` folder.** Installing the `/bootstrap` command
+> copies only the command prompt; at runtime it searches the disk for this folder and reads
+> `BOOTSTRAP.md` and `templates/` from it. You can move it (for example into `~/repos` or
+> `~/Downloads`), but if you delete it the command falls back to its condensed built-in procedure
+> without the template files and won't work as designed.
+
 ### Case A — `/bootstrap` installed + existing codebase
 
 1. `cd` into the repo root.

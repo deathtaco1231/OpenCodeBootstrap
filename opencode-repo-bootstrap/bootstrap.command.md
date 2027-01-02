@@ -5,17 +5,24 @@ description: Bootstrap a repo (inherited or brand-new) — onboarding docs, prim
 You are running the **Repo Bootstrap Playbook** on the repository in the current working
 directory.
 
-First, locate the playbook folder (it contains `BOOTSTRAP.md` and a `templates/` directory).
-Check these locations in order and use the first that exists:
+First, locate the playbook folder (the directory named `opencode-repo-bootstrap`; it contains
+`BOOTSTRAP.md` and a `templates/` directory). It usually lives inside a clone or extracted
+download of the `OpenCodeBootstrap` repository. Use your file-search tools to find it; do not
+assume a fixed path. Check in order:
 
-1. The user's Downloads folder — `%USERPROFILE%\Downloads\opencode-repo-bootstrap` on Windows,
-   `~/Downloads/opencode-repo-bootstrap` on macOS/Linux.
-2. `~/opencode-repo-bootstrap`.
-3. A `repo-bootstrap` or `opencode-repo-bootstrap` folder inside the current repo.
-4. If none are found, ask the user for the path to their `BOOTSTRAP.md`.
+1. Inside the current project or its ancestors (any `opencode-repo-bootstrap` or
+   `repo-bootstrap` folder).
+2. Common locations under the user's home directory — `Downloads`, `repos`, `projects`, `src`,
+   `code` — and the home directory itself (e.g. `~/opencode-repo-bootstrap`).
+3. A broader search from the user's home directory for `**/opencode-repo-bootstrap/BOOTSTRAP.md`
+   (or any `BOOTSTRAP.md` next to a `templates/` directory), skipping large hidden/cache
+   directories.
 
-If you find it, read `BOOTSTRAP.md` and the files in `templates/` and follow them exactly. If you
-cannot find it, use the condensed procedure below, which is complete on its own.
+If you find it, read `BOOTSTRAP.md` and every file in `templates/` and follow them exactly.
+If you cannot find it after searching, tell the user the playbook folder is missing and ask for
+the path to their `BOOTSTRAP.md` — mention that without it, only the condensed procedure below
+(without the template files) is available. If the user prefers not to provide a path, continue
+with the condensed procedure, noting that generated docs may differ from the templates.
 
 Apply these operating principles throughout:
 
